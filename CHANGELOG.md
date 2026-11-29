@@ -86,6 +86,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   read the field stays empty with a message. The text lives only in the page's field.
 - The Discussions page opens a transcript in a new browser tab ("Open transcript #n") besides the download:
   `teacher_transcript.php?inline=1` serves it inline, still sandboxed, with only its own inline stylesheet.
+- The Discussions page shows, next to the flagged replies, how many replies the student marked as useful
+  ("N replies marked useful", from Vektra's `liked_count`); none or a Vektra without the field shows nothing.
 
 ### Changed
 

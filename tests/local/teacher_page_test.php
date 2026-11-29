@@ -372,23 +372,27 @@ final class teacher_page_test extends \advanced_testcase {
     }
 
     /**
-     * The flagged replies of a session: one, several, none; an absent or malformed field counts as none.
+     * The flagged and useful replies of a session: one, several, none; an absent or malformed field counts as none.
      */
-    public function test_flagged_replies(): void {
+    public function test_flagged_and_useful_replies(): void {
         $api = new teacher_api(new assess_client(null, $this->transport));
-        $cases = [[1, get_string('teacher_flagged_one', 'local_vektradiscuss')],
-            [3, get_string('teacher_flagged', 'local_vektradiscuss', 3)], [0, null], ['2', null], [-1, null], [null, null]];
-        foreach ($cases as [$value, $expected]) {
-            $list = $this->list_with('t1');
-            $list['students'][0]['sessions'][0][teacher_page::FLAGGED_FIELD] = $value;
-            $this->transport->respond(200, $list);
-            $ctx = $this->page()->context($api->list_sessions(
-                (int) $this->cm->id,
-                (int) $this->course->id,
-                'quiz',
-                (int) $this->teacher->id
-            ));
-            $this->assertSame($expected, $ctx['students'][0]['sessions'][0]['flagged'], var_export($value, true));
+        $fields = ['flagged' => [teacher_page::FLAGGED_FIELD, 'teacher_flagged'],
+            'liked' => [teacher_page::LIKED_FIELD, 'teacher_liked']];
+        foreach ($fields as $out => [$field, $key]) {
+            $cases = [[1, get_string($key . '_one', 'local_vektradiscuss')],
+                [3, get_string($key, 'local_vektradiscuss', 3)], [0, null], ['2', null], [-1, null], [null, null]];
+            foreach ($cases as [$value, $expected]) {
+                $list = $this->list_with('t1');
+                $list['students'][0]['sessions'][0][$field] = $value;
+                $this->transport->respond(200, $list);
+                $ctx = $this->page()->context($api->list_sessions(
+                    (int) $this->cm->id,
+                    (int) $this->course->id,
+                    'quiz',
+                    (int) $this->teacher->id
+                ));
+                $this->assertSame($expected, $ctx['students'][0]['sessions'][0][$out], $field . ' ' . var_export($value, true));
+            }
         }
         $this->transport->respond(200, $this->list_with('t1'));
         $ctx = $this->page()->context($api->list_sessions(
@@ -398,6 +402,22 @@ final class teacher_page_test extends \advanced_testcase {
             (int) $this->teacher->id
         ));
         $this->assertNull($ctx['students'][0]['sessions'][0]['flagged']);
+        $this->assertNull($ctx['students'][0]['sessions'][0]['liked']);
+
+        // Both badges in the row, each only with its own count.
+        $list = $this->list_with('t1');
+        $list['students'][0]['sessions'][0][teacher_page::FLAGGED_FIELD] = 1;
+        $list['students'][0]['sessions'][0][teacher_page::LIKED_FIELD] = 2;
+        $this->transport->respond(200, $list);
+        $ctx = $this->page()->context($api->list_sessions(
+            (int) $this->cm->id,
+            (int) $this->course->id,
+            'quiz',
+            (int) $this->teacher->id
+        ));
+        $html = $GLOBALS['OUTPUT']->render_from_template('local_vektradiscuss/teacher_sessions', $ctx);
+        $this->assertStringContainsString(get_string('teacher_flagged_one', 'local_vektradiscuss'), $html);
+        $this->assertStringContainsString(get_string('teacher_liked', 'local_vektradiscuss', 2), $html);
     }
 
     /**

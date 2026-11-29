@@ -53,6 +53,9 @@ class teacher_page {
     /** @var string Field of a listed session: replies the student flagged as wrong (REQ-103); absent = none. */
     public const FLAGGED_FIELD = 'flagged_count';
 
+    /** @var string Field of a listed session: replies the student marked as useful (thumbs up); absent = none. */
+    public const LIKED_FIELD = 'liked_count';
+
     /** @var string[] Session states with their own label. */
     private const STATES = ['STARTING', 'ACTIVE', 'OUTAGE', 'CLOSED'];
 
@@ -285,7 +288,8 @@ class teacher_page {
                 'closereason' => ($session['close_reason'] ?? null) !== null
                     ? self::label('teacher_close_', $session['close_reason'], self::CLOSE_REASONS) : null,
                 'closedat' => self::date($session['closed_at'] ?? null),
-                'flagged' => self::flagged($session),
+                'flagged' => self::counted($session, self::FLAGGED_FIELD, 'teacher_flagged'),
+                'liked' => self::counted($session, self::LIKED_FIELD, 'teacher_liked'),
                 'deliveries' => self::deliveries($session['deliveries'] ?? []),
                 'hasdeliveries' => !empty($session['deliveries']),
                 'tid' => $tid = $this->transcript_id($session),
@@ -513,17 +517,20 @@ class teacher_page {
     }
 
     /**
-     * "N flagged replies" for a session, or null when there are none (or the field is absent or malformed).
+     * "N flagged replies" or "N replies marked useful" for a session, or null when there are none (or the field is
+     * absent or malformed).
      *
      * @param array $session
+     * @param string $field Vektra's count field
+     * @param string $key String key: $key for several, $key . '_one' for one
      * @return string|null
      */
-    private static function flagged(array $session): ?string {
-        $n = $session[self::FLAGGED_FIELD] ?? 0;
+    private static function counted(array $session, string $field, string $key): ?string {
+        $n = $session[$field] ?? 0;
         if (!is_int($n) || $n <= 0) {
             return null;
         }
-        return get_string($n === 1 ? 'teacher_flagged_one' : 'teacher_flagged', self::C, $n);
+        return get_string($n === 1 ? $key . '_one' : $key, self::C, $n);
     }
 
     /**

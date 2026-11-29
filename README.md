@@ -125,7 +125,7 @@ the activity's settings from Vektra when the form opens, and saves only what you
 
 **Discussions page.** The activity's *Discussions* entry (teachers who can see transcripts) lists
 each student's sessions, how their transcripts were delivered, the new sessions granted and the extra
-time. A session whose replies the student flagged as wrong shows how many. Teachers who can manage
+time. A session shows how many replies the student flagged as wrong and how many they marked as useful. Teachers who can manage
 discussions can:
 
 - grant a new session after a student's latest closed one, with a reason that only this page shows
