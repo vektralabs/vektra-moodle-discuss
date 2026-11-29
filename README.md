@@ -2,7 +2,7 @@
 
 Moodle **local plugin** (`local_vektradiscuss`) for the Vektra *assessment discussion*
 feature: a student discusses their own, already-graded quiz or assignment attempt with an
-AI assistant, and a transcript is delivered to the teacher as a basis for the oral exam.
+AI assistant, and a transcript is delivered to the teacher, who decides what follows.
 
 This is a thin Moodle-side adapter. All authority (session lifecycle, eligibility gates,
 grade/rubric access, LLM, transcript rendering and delivery) lives in the Vektra backend

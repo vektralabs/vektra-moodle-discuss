@@ -96,6 +96,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   its name. Field names and the API (`pasted_rubric`) are unchanged.
 - Course material search starts on for an activity Vektra has no configuration for (`configured: false`),
   and is sent, with the required confirmation, only when the discussion is turned on in the same save.
+- The pre-session note on unreadable files no longer mentions the oral exam, which may not take place: "tell
+  your teacher" / "segnalalo al docente", as Vektra's grade notice now ends "the teacher decides".
 
 ### Fixed
 
