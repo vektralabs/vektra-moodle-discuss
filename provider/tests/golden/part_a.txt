@@ -1,7 +1,7 @@
 === m43_quiz_review_all_stu1 ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -21,7 +21,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_review_all_stu2 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -42,7 +42,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_review_all_stu3 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -63,7 +63,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_review_mixed_stu1 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -81,7 +81,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_gm_highest_stu1 ===
 Quiz
 Tentativo #2 di 4 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -99,7 +99,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_gm_first_stu1 ===
 Quiz
 Tentativo #1 di 4 (metodo: primo tentativo)
-Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -117,7 +117,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_gm_last_stu1 ===
 Quiz
 Tentativo #4 di 4 (metodo: ultimo tentativo)
-Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -135,7 +135,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_gm_average_stu1 ===
 Quiz
 Tentativo #4 di 4 (metodo: media dei tentativi)
-Voto registrato: 6,25/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 6,25/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -153,7 +153,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_essay_stu1 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 8,33/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 8,33/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -171,7 +171,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_types_stu1 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 5,38/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,38/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -197,7 +197,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Domanda 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_rubric_vis_stu1 ===
 Compito
-Voto registrato: 75,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 75,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -215,7 +215,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Criterio 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_rubric_hidden_stu1 ===
 Compito
-Voto registrato: 50,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 50,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -233,7 +233,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Criterio 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_scale_stu1 ===
 Compito
-Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -249,7 +249,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_simple_stu1 ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -265,7 +265,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_wf_stu1 ===
 Compito
-Voto registrato: 80,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 80,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -282,7 +282,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Con
 === m43_quiz_review_mixed_toggle_on ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -299,7 +299,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Domanda 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_simple_toggle_on ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -315,7 +315,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f1_read ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -331,7 +331,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f2_read_partial ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -347,7 +347,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f3_unsupported_format ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -363,7 +363,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f4_too_large ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -379,7 +379,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f5_no_text ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -395,7 +395,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f6_protected ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -411,7 +411,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f7_corrupt ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -427,7 +427,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_file_f8_read ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -443,7 +443,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_files_all ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #2
 Durata: 60 minuti
 Materiale del corso: non usato
@@ -466,7 +466,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m43_assign_scale_with_files ===
 Compito
-Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -485,7 +485,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Con
 === m43_quiz_marks_max_only ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -506,7 +506,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_marks_hidden ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -527,7 +527,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m43_quiz_session_3_extra_time ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #3
 Riga di contesto della sessione precedente (piano 8).
 Durata: 90 minuti
@@ -548,7 +548,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_review_all_stu1 ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -568,7 +568,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_review_all_stu2 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -589,7 +589,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_review_all_stu3 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -610,7 +610,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_review_mixed_stu1 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -628,7 +628,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_gm_highest_stu1 ===
 Quiz
 Tentativo #2 di 4 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -646,7 +646,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_gm_first_stu1 ===
 Quiz
 Tentativo #1 di 4 (metodo: primo tentativo)
-Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -664,7 +664,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_gm_last_stu1 ===
 Quiz
 Tentativo #4 di 4 (metodo: ultimo tentativo)
-Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 0,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -682,7 +682,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_gm_average_stu1 ===
 Quiz
 Tentativo #4 di 4 (metodo: media dei tentativi)
-Voto registrato: 6,25/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 6,25/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -700,7 +700,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_essay_stu1 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 8,33/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 8,33/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -718,7 +718,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_types_stu1 ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 5,38/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,38/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -744,7 +744,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Domanda 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_rubric_vis_stu1 ===
 Compito
-Voto registrato: 75,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 75,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -762,7 +762,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Criterio 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_rubric_hidden_stu1 ===
 Compito
-Voto registrato: 50,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 50,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -780,7 +780,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Criterio 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_scale_stu1 ===
 Compito
-Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -796,7 +796,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_simple_stu1 ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -812,7 +812,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_wf_stu1 ===
 Compito
-Voto registrato: 80,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 80,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -829,7 +829,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Con
 === m52_quiz_review_mixed_toggle_on ===
 Quiz
 Tentativo #1 di 1 (metodo: voto più alto)
-Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 5,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -846,7 +846,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Domanda 1» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_simple_toggle_on ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -862,7 +862,7 @@ Nessun file consegnato.
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f1_read ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -878,7 +878,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f2_read_partial ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -894,7 +894,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f3_unsupported_format ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -910,7 +910,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f4_too_large ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -926,7 +926,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f5_no_text ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -942,7 +942,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f6_protected ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -958,7 +958,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f7_corrupt ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -974,7 +974,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_file_f8_read ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -990,7 +990,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_files_all ===
 Compito
-Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 85,00/100 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #2
 Durata: 60 minuti
 Materiale del corso: non usato
@@ -1013,7 +1013,7 @@ File consegnati:
 Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Consegna» o «Valutazione complessiva»). L'assistente spiega e discute, ma non cambia il voto.
 === m52_assign_scale_with_files ===
 Compito
-Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: Good (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 45 minuti
 Materiale del corso: non usato
@@ -1032,7 +1032,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Con
 === m52_quiz_marks_max_only ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -1053,7 +1053,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_marks_hidden ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #1
 Durata: 30 minuti
 Materiale del corso: non usato
@@ -1074,7 +1074,7 @@ Come procedere: chiedi di un elemento usando la sua etichetta (per esempio «Dom
 === m52_quiz_session_3_extra_time ===
 Quiz
 Tentativo #1 di 2 (metodo: voto più alto)
-Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide l'orale
+Voto registrato: 10,00/10 (letto il 15/01/2027). Il voto NON è stato modificato da questa discussione; decide il docente
 Sessione #3
 Riga di contesto della sessione precedente (piano 8).
 Durata: 90 minuti
