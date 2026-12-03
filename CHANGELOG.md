@@ -126,7 +126,8 @@ be turned on and each quiz or assignment enabled by its teacher.
   request id reaches the browser. Nothing is cached server-side or in the browser (CI guard).
 - The token is posted only to the configured UI origin, never to `*`; a UI origin equal to the Moodle
   origin is refused.
-- The site kill switch is enforced by the client: a disabled site sends nothing to Vektra.
+- The site kill switch is enforced by the client: a disabled site sends nothing to Vektra, except privacy
+  export and erasure requests (the data may still be held by Vektra).
 - https is mandatory for the API URL and the UI origin; `$CFG->debugdeveloper` no longer relaxes it (only an
   explicit code-level override, used by the smoke CLI `--allow-local`).
 - Log redaction is structural (any depth, any value type) and cannot fail on very long values; a body that
