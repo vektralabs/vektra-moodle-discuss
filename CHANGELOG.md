@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-03
+
+First release of the assessment discussion plugin (alpha). Pairs with
+Vektra 0.9.0, the first Vektra release with the assessment discussion
+(see Compatibility in the README); it needs `block_vektra` 2026103001 or
+later for the Vektra API settings. Off by default: the site kill switch must
+be turned on and each quiz or assignment enabled by its teacher.
+
 ### Added
 
 - Plugin scaffold: `version.php` (Moodle 4.3 to 5.2, depends on `block_vektra`), six
